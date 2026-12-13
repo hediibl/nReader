@@ -132,7 +132,7 @@ class WiiNand:
         for i in range(8):
             page = self.nandFile.read(pageLen)
             buf[i * 0x800:(i + 1) * 0x800] = page[:0x800]
-        return AES.new(self.aesKey, AES.MODE_CBC, iv=self.aesIv).decrypt(bytes(buf))
+        return AES.new(self.aesKey, AES.MODE_CBC, IV=self.aesIv).decrypt(bytes(buf))
 
     def _getFat(self, index):
         """
