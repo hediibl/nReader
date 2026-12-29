@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<app version="1">
+    <name>nReader</name>
+    <version>3.0.0</version>
+    <author>hediibl</author>
+    <release_date>20261229</release_date>
+    <short_description>Wii report tool</short_description>
+    <long_description>
+Creates a detailed report of your Wii and sends it to local drives as well as our online database at https://nreader.eu.
+Online reports are public and include non-sensitive yet personal data. To keep yours private, disconnect your Wii from the Internet first.
+
+Not compatible with the Wii U's vWii (yet) or Dolphin Emulator.
+    </long_description>
+    <ahb_access/>
+</app>
