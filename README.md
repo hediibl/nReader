@@ -11,7 +11,7 @@ Not compatible with the Wii U's vWii (yet) or Dolphin Emulator.
 Get the latest version from the [releases page](https://github.com/hediibl/nReader/releases). To launch the app, either:
 
 - **Run an exploit** (recommended, because nondestructive) with `boot.elf` copied to the root of your SD card or USB drive;
-- **Use the Homebrew Channel** (more convenient) with `nReader.zip` extracted to the root of your preferred drive.
+- **Use the Homebrew Channel** (more convenient) with `nReader_wii.zip` extracted to the root of your preferred drive.
 
 
 ## Build
